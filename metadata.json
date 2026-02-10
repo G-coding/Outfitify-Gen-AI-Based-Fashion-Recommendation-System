@@ -1,0 +1,8 @@
+{
+  "name": "Outfitify",
+  "description": "An aesthetic AI-powered fashion stylist chatbot that analyzes your features to provide personalized outfit recommendations.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
